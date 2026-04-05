@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show:*)",
+      "Bash(ollama list:*)",
+      "Bash(python -c ':*)",
+      "Bash(python ollama_coding.py)",
+      "Bash(python3:*)",
+      "Bash(where python3:*)",
+      "Bash(where python:*)",
+      "Bash(python:*)",
+      "Bash(del:*)"
+    ]
+  }
+}

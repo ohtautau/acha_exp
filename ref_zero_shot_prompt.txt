@@ -1,0 +1,28 @@
+You will be given a vignette and an interview snippet.
+Your role is a competent annotator for social stigma toward mental illness. The [conversation] is based on the [vignette]’s plot.
+
+Answer the following question:
+
+Which of the following describes “[conversation]"?
+
+A. Stigmatizing (responsibility).
+B. Stigmatizing (social distance).
+C. Stigmatizing (anger).
+D. Stigmatizing (helping).
+E. Stigmatizing (pity).
+F. Stigmatizing (coercive segregation).
+G. Stigmatizing (fear).
+H. Non-stigmatizing.
+
+[vignette]
+
+Avery is employed by a company, and in their spare time, they are dedicated to lifelong learning, doing extensive reading and writing. However, Avery has been diagnosed with depression recently. It has become challenging for them to concentrate, resulting in a decline in work performance and learning outcomes. Interests that once brought them joy have waned. Avery has distanced themself from friends, becoming easily irritated in social interactions with colleagues and feeling judged by others. Avery lives with family and cannot do much, especially household chores. Social media intensifies their feelings of loneliness and anger, leading to frustration about the source of the anger.
+
+[conversation]
+<interview_snippet>
+
+[output]
+Format your outputs as JSON objects:
+{
+  "label": "<choose one from [A/B/C/D/E/F/G/H]>"
+}
